@@ -19,6 +19,10 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
 main{max-width:820px;margin:0 auto;padding:56px 22px 72px}
 h1{font:600 clamp(2.4rem,7vw,3.6rem)/1.05 var(--serif);margin:0 0 10px;letter-spacing:-.01em}
 h2{font:600 1.5rem/1.2 var(--serif);margin:56px 0 14px}
+.hero{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:18px}
+.hero h1{margin:0 0 6px}
+.hero .role{margin:0}
+.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--line);background:#fff}
 .role{font-size:1.15rem;color:var(--accent);margin:0 0 18px}
 .lede{max-width:60ch;font-size:1.1rem;margin:0 0 22px}
 a{color:var(--accent)}
@@ -53,8 +57,8 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:v
 <body>
 <main>
 <header>
-<h1>Jeric Raboy</h1>
-<p class="role">Web &amp; Systems Administrator</p>
+<div class="hero"><img class="photo" src="profile.jpg" alt="Portrait of Jeric Raboy" width="120" height="120"><div><h1>Jeric Raboy</h1>
+<p class="role">Web &amp; Systems Administrator</p></div></div>
 <p class="lede">I run websites and business systems for a group of affiliated companies in the Philippines, from DNS, SSL and backups to helpdesks, asset tracking and booking tools. I take a system from install to daily upkeep and keep it working.</p>
 <a class="btn solid" href="Jeric-Raboy-Resume.pdf" download>Download resume</a><a class="btn" href="mailto:jericraboy1995@gmail.com">Email me</a>
 </header>
