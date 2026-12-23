@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeric Raboy – Web &amp; Systems Administrator</title>
+<meta name="claude:search" content="Personal portfolio of Jeric Raboy, a web and systems administrator in the Philippines. Lists the websites, helpdesk, asset tracking, booking and inventory systems he deploys and maintains, plus his stack and experience. Single-page layout with light and dark themes, similar to an IT administrator or sysadmin resume site.">
+<style>
+:root{
+  --bg:#f5f7f9;--fg:#14202b;--muted:#51606d;--line:#d5dde3;--panel:#ffffff;--accent:#0f5c7a;--live:#1f8a4c;
+  --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1a22;--fg:#e6eef2;--muted:#9fb0bc;--line:#26394a;--panel:#142431;--accent:#6bbbda;--live:#4fc17f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1a22;--fg:#e6eef2;--muted:#9fb0bc;--line:#26394a;--panel:#142431;--accent:#6bbbda;--live:#4fc17f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
+main{max-width:820px;margin:0 auto;padding:56px 22px 72px}
+h1{font:600 clamp(2.4rem,7vw,3.6rem)/1.05 var(--serif);margin:0 0 10px;letter-spacing:-.01em}
+h2{font:600 1.5rem/1.2 var(--serif);margin:56px 0 14px}
+.role{font-size:1.15rem;color:var(--accent);margin:0 0 18px}
+.lede{max-width:60ch;font-size:1.1rem;margin:0 0 22px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--accent);border-radius:6px;text-decoration:none;font-weight:600}
+.btn:hover{background:var(--accent);color:var(--bg)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{text-align:left;padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line);font-size:.95rem}
+th{font-weight:600;color:var(--muted);font-size:.85rem}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);margin-right:8px}
+.note{color:var(--muted);font-size:.9rem;margin:10px 0 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 28px;margin:0}
+.skills dt{font-weight:600;margin-bottom:2px}
+.skills dd{margin:0;color:var(--muted)}
+.job{margin:0 0 16px}
+.job strong{display:block}
+.job span{color:var(--muted);font-size:.92rem}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Jeric Raboy</h1>
+<p class="role">Web &amp; Systems Administrator</p>
+<p class="lede">I run websites and business systems for a group of affiliated companies in the Philippines, from DNS, SSL and backups to helpdesks, asset tracking and booking tools. I take a system from install to daily upkeep and keep it working.</p>
+<a class="btn" href="mailto:jericraboy1995@gmail.com">Email me</a>
+</header>
+
+<section aria-labelledby="systems">
+<h2 id="systems">Systems I run</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Table of deployed systems">
+<table>
+<thead><tr><th>System</th><th>What I do</th><th>Stack</th></tr></thead>
+<tbody>
+<tr><td><span class="dot"></span>Asset &amp; Room Request System (ARS)</td><td>Hand-coded web app where staff request assets and rooms and MIS approves them. Includes roles, an approval workflow and audit logs.</td><td>PHP, MySQL, cPanel</td></tr>
+<tr><td><span class="dot"></span><a href="https://cartalenterprises.com" target="_blank" rel="noopener">Cartal Enterprises website</a></td><td>Built and deployed the company site. Handle hosting, DNS, SSL and ongoing maintenance.</td><td>WordPress, Elementor, cPanel</td></tr>
+<tr><td><span class="dot"></span>Cartal helpdesk</td><td>Set up the support portal, ticket management and SLA workflows.</td><td>osTicket, PHP, MySQL</td></tr>
+<tr><td><span class="dot"></span>Logistics helpdesk</td><td>Deployed and configured a second osTicket instance, including user management.</td><td>osTicket, PHP, MySQL</td></tr>
+<tr><td><span class="dot"></span>IT asset management</td><td>Deployed and maintain the asset register, with a custom-branded login page.</td><td>Snipe-IT, Linux, MySQL</td></tr>
+<tr><td><span class="dot"></span>Room reservation</td><td>Customized the booking interface and manage users, scheduling and admin settings.</td><td>MRBS, PHP, MySQL</td></tr>
+<tr><td><span class="dot"></span>Inventory system</td><td>Installed, configured and administer an on-premise inventory platform.</td><td>OpenBoxes, Ubuntu, Proxmox, PostgreSQL</td></tr>
+<tr><td><span class="dot"></span><a href="https://variancetradingcorporation.com" target="_blank" rel="noopener">Variance Trading Corporation website</a></td><td>Maintenance, backups, security, content updates, DNS and SSL.</td><td>WordPress, cPanel, MySQL</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Most of these are open-source platforms that I deploy, configure and customize. The ARS is code I wrote myself. Internal tools are described without links.</p>
+</section>
+
+<section aria-labelledby="stack">
+<h2 id="stack">What I work with</h2>
+<dl class="skills">
+<div><dt>Web</dt><dd>WordPress, WooCommerce, Elementor, plugin troubleshooting</dd></div>
+<div><dt>Servers</dt><dd>Linux, cPanel, hosting migrations, DNS, SSL, backups</dd></div>
+<div><dt>Databases</dt><dd>MySQL, PostgreSQL, routine backups and integrity checks</dd></div>
+<div><dt>Business tools</dt><dd>osTicket, Snipe-IT, Kanboard, GLPI, MRBS</dd></div>
+<div><dt>Support</dt><dd>Remote support tools, documentation, user onboarding</dd></div>
+<div><dt>Learning now</dt><dd>Node.js and backend development</dd></div>
+</dl>
+</section>
+
+<section aria-labelledby="exp">
+<h2 id="exp">Experience</h2>
+<p class="job"><strong>Web and Database Administrator, Variance Trading Corporation</strong><span>December 2024 to present</span></p>
+<p class="job"><strong>Technical Officer in Charge, Maxcor Inter-Ventures Company</strong><span>2021 to 2023, technical support for hardware, software and networks</span></p>
+<p class="job"><strong>BS Information Technology, City of Malabon University</strong><span>2014 to 2018</span></p>
+</section>
+
+<footer>
+<p>Open to web and systems administration roles. Write to <a href="mailto:jericraboy1995@gmail.com">jericraboy1995@gmail.com</a>.</p>
+</footer>
+</main>
+</body>
+</html>
